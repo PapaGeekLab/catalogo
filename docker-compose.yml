@@ -1,0 +1,23 @@
+# Catálogo: copy .env.example to .env, fill in what you use, then: docker compose up -d
+services:
+  catalogo:
+    build: .
+    # image: ghcr.io/PapaGeekLab/catalogo:latest   # once a published image exists, use it instead of "build"
+    container_name: catalogo
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/data
+      # Optional, read-only folders (see ROMS_DIR and FOLDERS in .env):
+      # - /path/to/roms:/roms:ro
+      # - /path/to/activities:/folders/activities:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 256m
