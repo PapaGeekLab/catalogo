@@ -4,7 +4,7 @@ const LANGS = { en: 'English', pt: 'Português' };
 const STRINGS = {
   en: {
     search: 'Do I already have it?', back: 'Back', home_title: 'Everything you have, in one place',
-    home_sub: 'Look here before you download or buy. Nothing ends up twice.',
+    home_sub: 'Look here before you buy. Nothing ends up twice.',
     updated: 'Lists updated on {d} at {h}. Read-only: nothing is changed, deleted or downloaded from here.',
     demo_banner: 'Demo mode: every title here is made up.',
     n_movies: 'movies', n_episodes: 'episodes', n_games: 'games', n_books: 'books',
@@ -72,7 +72,7 @@ const STRINGS = {
   },
   pt: {
     search: 'Já tenho isto?', back: 'Voltar', home_title: 'Tudo o que temos, num só sítio',
-    home_sub: 'Antes de descarregar ou comprar, procura aqui. Assim nada fica repetido.',
+    home_sub: 'Antes de comprar, procura aqui. Assim nada fica repetido.',
     updated: 'Listas atualizadas a {d} às {h}. Só leitura: nada é alterado, apagado nem descarregado daqui.',
     demo_banner: 'Modo demonstração: todos os títulos são inventados.',
     n_movies: 'filmes', n_episodes: 'episódios', n_games: 'jogos', n_books: 'livros',

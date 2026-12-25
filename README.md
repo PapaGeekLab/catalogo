@@ -6,7 +6,7 @@
 
 ![Home screen](docs/screenshots/home.png)
 
-Catálogo reads the apps you already run (Jellyfin, Sonarr, Radarr, RomM, Kavita, Audiobookshelf, Navidrome, Seerr) and builds a single, fast list you can open on your phone. Before you buy or download something, type its name: you get a yes or a no in a second.
+Catálogo reads the apps you already run (Jellyfin, Sonarr, Radarr, RomM, Kavita, Audiobookshelf, Navidrome, Seerr) and builds a single, fast list you can open on your phone. Before you buy something, type its name: you get a yes or a no in a second.
 
 It **never changes anything** on your servers. It only reads, and your API keys stay inside the container.
 

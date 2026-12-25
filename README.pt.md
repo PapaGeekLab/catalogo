@@ -6,7 +6,7 @@
 
 ![Ecrã inicial](docs/screenshots/home-pt.png)
 
-O Catálogo lê as aplicações que já usas (Jellyfin, Sonarr, Radarr, RomM, Kavita, Audiobookshelf, Navidrome, Seerr) e monta uma lista única e rápida que abres no telemóvel. Antes de comprar ou descarregar alguma coisa, escreve o nome: tens um sim ou um não num segundo.
+O Catálogo lê as aplicações que já usas (Jellyfin, Sonarr, Radarr, RomM, Kavita, Audiobookshelf, Navidrome, Seerr) e monta uma lista única e rápida que abres no telemóvel. Antes de comprar alguma coisa, escreve o nome: tens um sim ou um não num segundo.
 
 **Nunca altera nada** nos teus servidores. Só lê, e as tuas chaves de API ficam dentro do contentor.
 
